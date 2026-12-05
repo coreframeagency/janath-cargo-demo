@@ -185,7 +185,7 @@ html[lang="si"] .desk-h{letter-spacing:0;font-size:14px}
 .facts{display:grid;gap:0;border-top:1px solid var(--line)}
 .facts div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .facts dt{color:var(--muted);font-size:15px}
-html[data-route="ph"] [data-route-card="il"],html:not([data-route="ph"]) [data-route-card="ph"]{display:none}
+html[data-route="ph"] [data-route-card="il"],html:not([data-route="ph"]) [data-route-card="ph"]{display:none!important}
 
 /* ---------- how it works (pinned map) ---------- */
 .journey{position:relative;background:var(--ink);color:var(--white);height:420vh}
@@ -485,6 +485,7 @@ html[lang="si"] .nosend h3,html[lang="si"] .office h3{font-size:24px;line-height
 .route-cards{grid-template-columns:1fr}
 .route-card{border-radius:0;box-shadow:none!important}
 .route-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+html.sda .route-card{display:grid}
 .route-card:hover{border-color:var(--blue)}
 .route-card .ph{aspect-ratio:auto;min-height:360px}
 .route-card .photo{transition:transform .55s var(--ease)}
