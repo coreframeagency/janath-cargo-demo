@@ -233,7 +233,7 @@ html[lang="si"] .mk{letter-spacing:0;text-transform:none;font-size:15px}
 .m-frame{position:absolute;inset:0;border-radius:0;clip-path:inset(var(--mi-y,0px) var(--mi-x,0px) round var(--mi-r,0px))}
 .m-frame::after{left:calc(var(--mi-x,0px) + 16px);top:calc(var(--mi-y,0px) + 16px);right:auto;bottom:auto;max-width:60ch}
 .m-media{position:absolute;inset:0;z-index:2;transform:scale(var(--ms,1));transform-origin:82% 32%;will-change:transform}
-.m-frame .photo{object-position:70% 40%}
+.m-frame .photo{object-position:55% 50%}
 .m-shade{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(70% 85% at 0% 100%,rgba(11,26,46,.86) 0%,rgba(11,26,46,.5) 40%,rgba(11,26,46,0) 74%),linear-gradient(0deg,rgba(11,26,46,.3) 0%,rgba(11,26,46,0) 28%)}
 .m-copy{position:absolute;left:0;right:0;bottom:0;z-index:4;padding-bottom:clamp(40px,8vh,96px);opacity:var(--mt-o,1);transform:translateY(var(--mt-y,0px))}
 .m-line{font:600 clamp(40px,3.9vw,60px)/1.02 var(--head);letter-spacing:-.004em;max-width:7.6em;text-wrap:balance}
@@ -426,8 +426,7 @@ html[lang="si"] .nosend h3,html[lang="si"] .office h3{font-size:24px;line-height
   .m-copy{padding-bottom:40px}
 }
 @media (max-aspect-ratio:4/5){
-  .m-frame .photo{object-position:66% 40%}
-  .m-frame.is-tall .photo{object-position:50% 40%}
+  .m-frame .photo{object-position:60% 50%}
   .m-shade{background:linear-gradient(0deg,rgba(11,26,46,.9) 0%,rgba(11,26,46,.5) 28%,rgba(11,26,46,0) 52%)}
 }
 @media (max-width:560px){

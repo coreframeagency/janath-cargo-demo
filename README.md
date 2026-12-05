@@ -10,7 +10,7 @@ site/
   404.html              not-found page
   assets/css/site.css   styles: Janath palette, Figtree / Noto Sans Sinhala
   assets/js/i18n.js     Sinhala text, Philippines-route English text, WhatsApp messages
-  assets/js/site.js     route switch, language switch, quote form, header, scroll effects, photo slots
+  assets/js/site.js     route switch, language switch, quote form, header, scroll effects
   assets/fonts/         self-hosted subsets of the brand fonts (SIL OFL)
   assets/img/           logo files, share image, customer-portal screens
   assets/photos/        imagery used on the site
@@ -21,7 +21,7 @@ site/
 1. Hero — route switch (Israel → Sri Lanka or Israel → Philippines), shipping headline, and Israel team phone and WhatsApp contacts.
 2. Routes — one card per destination, with door-to-door collection and delivery information.
 3. How it works — four steps beside a route map. For Israel → Sri Lanka the section pins on desktop and the map animates as you scroll; for Israel → Philippines it shows a still map of that route.
-3b. The doorstep — full-screen photo of the delivery reaching the family. The framed photo opens to full screen while the section is pinned, then the line "Every parcel has someone waiting at the other end." appears.
+3b. The doorstep — full-screen delivery photograph. The framed photo opens to full screen while the section is pinned, then the line "Every parcel has someone waiting at the other end." appears.
 4. Customer portal — real screens from the Janath Cargo portal with sample data, marked "Launching soon".
 5. About, a customer review, Help, Israel team contacts, and Contact.
 
@@ -30,6 +30,8 @@ Scrolling: on a mouse or trackpad, wheel scrolling glides (eased in `site.js`). 
 The route switch changes the selected desk, route steps, map and WhatsApp messages, and is remembered. `?to=ph` opens the Israel → Philippines route; `?lang=si` opens Sinhala.
 
 Unconfirmed contact details, social accounts and statistics are omitted from the public page.
+
+The route, about and delivery photographs are illustrative licensed stock images, not photographs of Janath Cargo shipments. Sources: [Israel route](https://unsplash.com/photos/woman-checking-package-with-phone-near-laptop-and-boxes-k63Or81F8-M) by Rifki Kurniawan, [Philippines route](https://unsplash.com/photos/cargo-ship-loaded-with-shipping-containers-at-a-port-T2zsJgHKW3U) by Wolfgang Weiser, [about](https://unsplash.com/photos/delivery-person-loading-cardboard-boxes-a85IYeAXgxU) by Claudio Schwarz, and [delivery](https://unsplash.com/photos/couple-signing-for-a-package-delivery-at-the-door-Kd27X69pYyo) by Vitaly Gariev. These are free under the Unsplash License. Replace them with approved company photographs when supplied.
 
 ## Map
 
