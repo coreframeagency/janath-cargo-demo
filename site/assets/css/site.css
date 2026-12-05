@@ -243,6 +243,12 @@ html[lang="si"] .m-line{font-size:clamp(28px,2.8vw,42px);line-height:1.32;max-wi
 
 /* ---------- customer portal ---------- */
 .portal{background:var(--ice);overflow:hidden}
+.parcel-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,450px);gap:clamp(32px,7vw,100px);align-items:center}
+.parcel-grid .lede{max-width:38ch}
+.parcel-card{background:var(--navy);color:var(--white);padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.parcel-card p{font-size:clamp(18px,1.7vw,22px);line-height:1.45;max-width:32ch}
+.parcel-icon{display:grid;place-items:center;width:54px;height:54px;border:1px solid var(--dark-line);color:var(--sky)}
+.parcel-icon .i{width:27px;height:27px}
 .portal-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
 .badge{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--navy);color:var(--white);font:600 12px/1.2 var(--body);letter-spacing:.04em}
 .portal-copy .h2{margin-bottom:20px}
@@ -413,6 +419,8 @@ html[lang="si"] .nosend h3,html[lang="si"] .office h3{font-size:24px;line-height
 }
 @media (max-width:760px){
   .util{display:none}
+  .parcel-grid{grid-template-columns:1fr}
+  .parcel-card{gap:18px}
   .route-cards{grid-template-columns:1fr}
   .about-media{aspect-ratio:4/3}
   .office-grid,.review-grid{grid-template-columns:1fr}

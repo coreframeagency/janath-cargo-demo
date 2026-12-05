@@ -12,7 +12,7 @@ site/
   assets/js/i18n.js     Sinhala text, Philippines-route English text, WhatsApp messages
   assets/js/site.js     route switch, language switch, quote form, header, scroll effects
   assets/fonts/         self-hosted subsets of the brand fonts (SIL OFL)
-  assets/img/           logo files, share image, customer-portal screens
+  assets/img/           logo files and legacy portal assets
   assets/photos/        imagery used on the site
 ```
 
@@ -22,7 +22,7 @@ site/
 2. Routes — one card per destination, with door-to-door collection and delivery information.
 3. How it works — four steps beside a route map. For Israel → Sri Lanka the section pins on desktop and the map animates as you scroll; for Israel → Philippines it shows a still map of that route.
 3b. The doorstep — full-screen delivery photograph. The framed photo opens to full screen while the section is pinned, then the line "Every parcel has someone waiting at the other end." appears.
-4. Customer portal — real screens from the Janath Cargo portal with sample data, marked "Launching soon".
+4. Parcel updates — customers can ask the team for a status update using their receipt number on WhatsApp.
 5. About, a customer review, Help, Israel team contacts, and Contact.
 
 Scrolling: on a mouse or trackpad, wheel scrolling glides (eased in `site.js`). Touch, keyboard, scrollbar and in-page links keep the browser's own scrolling. Photographs have gentle parallax and the journey map animates with the steps. With reduced motion turned on, nothing moves or pins.
@@ -47,7 +47,7 @@ The Sri Lanka route uses +972 54-741-5262 and +972 54-950-5979. The Philippines 
 
 ## Content rules
 
-No invented prices, transit times, partners or statistics. The Isuru Sampath review was supplied by the site owner. The customer portal is shown as launching soon until it is open to customers.
+No invented prices, transit times, partners or statistics. The Isuru Sampath review was supplied by the site owner. The public site directs parcel status requests to the team on WhatsApp.
 
 ## Sign-ups backend
 

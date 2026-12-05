@@ -12,4 +12,4 @@ When Janath Cargo supplies approved real photographs, replace these files while 
 | `site/assets/photos/04-about.jpg` | About | The Janath Cargo team, van or warehouse. |
 | `site/assets/photos/05-doorstep.jpg` | Full-width doorstep section and social preview | A real delivery, with permission from everyone pictured. |
 
-Photographs should be licensed for commercial use and must not be described as Janath Cargo operations unless they genuinely are. The route map and portal screens are separate assets. The customer portal screens contain sample data and are marked as a preview on the page.
+Photographs should be licensed for commercial use and must not be described as Janath Cargo operations unless they genuinely are. The route map is a separate asset. Old portal preview images remain in the repository but are no longer displayed on the public page.
