@@ -31,6 +31,17 @@
 
   /* photo variants: a tall crop for portrait screens and a Philippines version, each used only when its file exists */
   const portraitMQ = window.matchMedia('(max-aspect-ratio: 4/5)');
+  // The ship photograph responds gently to the pointer on wide screens.
+  // The existing scroll parallax still provides movement on touch devices.
+  const hero = document.querySelector('.hero');
+  if (hero) {
+    hero.addEventListener('pointermove', (e) => {
+      if (reduce.matches || e.pointerType === 'touch' || window.innerWidth < 761) return;
+      const x = (e.clientX - hero.getBoundingClientRect().left) / hero.clientWidth - .5;
+      hero.style.setProperty('--hero-x', `${Math.round(x * 28)}px`);
+    }, { passive: true });
+    hero.addEventListener('pointerleave', () => hero.style.setProperty('--hero-x', '0px'));
+  }
   const probes = {};
   const exists = (src) => probes[src] || (probes[src] = new Promise((res) => { const t = new Image(); t.onload = () => res(true); t.onerror = () => res(false); t.src = src; }));
   const variantImgs = $$('img[data-tall], img[data-ph-src]');
