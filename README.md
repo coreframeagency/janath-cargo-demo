@@ -19,11 +19,11 @@ site/
 ## Page
 
 1. Hero — route switch (Israel → Sri Lanka or Israel → Philippines), shipping headline, and Israel team phone and WhatsApp contacts.
-2. Routes — one card per destination, with door-to-door collection and delivery information.
+2. Routes — the selected destination's card, with door-to-door collection and delivery information.
 3. How it works — four steps beside a route map. For Israel → Sri Lanka the section pins on desktop and the map animates as you scroll; for Israel → Philippines it shows a still map of that route.
 3b. The doorstep — full-screen delivery photograph. The framed photo opens to full screen while the section is pinned, then the line "Every parcel has someone waiting at the other end." appears.
 4. Parcel updates — customers can ask the team for a status update using their receipt number on WhatsApp.
-5. About, a customer review, Help, Israel team contacts, and Contact.
+5. About, the Sri Lanka customer's review on that route, Help, the selected Israel team contact card, and Contact.
 
 Scrolling: on a mouse or trackpad, wheel scrolling glides (eased in `site.js`). Touch, keyboard, scrollbar and in-page links keep the browser's own scrolling. Photographs have gentle parallax and the journey map animates with the steps. With reduced motion turned on, nothing moves or pins.
 
