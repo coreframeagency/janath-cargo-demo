@@ -17,7 +17,6 @@
 <meta property="og:image" content="https://janath-cargo-site.onrender.com/assets/img/og.png">
 <meta property="og:url" content="https://janath-cargo-site.onrender.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/gemunu-libre.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="assets/fonts/figtree.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 <script>document.documentElement.className='js';try{var q=new URLSearchParams(location.search),r=q.get('to')||q.get('from')||localStorage.getItem('jc-route');if(r)document.documentElement.dataset.route=r==='ph'?'ph':'il'}catch(e){}</script>
@@ -50,8 +49,6 @@
 <div class="util" role="region" aria-label="Contact and language" data-i18n-aria="u.region">
   <div class="wrap util-in">
     <div class="util-r">
-      <!-- Instagram goes here once Janath confirms the handle:
-           <a class="util-link" href="https://www.instagram.com/HANDLE/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram</span></a> -->
       <a class="util-link" data-desk="il" href="tel:+972547415262"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>+972 54-741-5262</span></a>
       <a class="util-link" data-desk="ph" href="tel:+972545825163"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>+972 54-582-5163</span></a>
       <button class="util-lang" type="button" data-lang-toggle><svg class="i" aria-hidden="true"><use href="#i-lang"/></svg><span class="lang-label" lang="si">සිංහල</span></button>
@@ -101,7 +98,7 @@
 
   <!-- HERO -->
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <figure class="ph ph-dark hero-media" data-slot="01" data-ph="Hero · wide 16:9 · container ship, port or loaded van at dusk">
+    <figure class="ph ph-dark hero-media">
       <div class="par" data-parallax="0.12"><img decoding="async" class="photo" src="assets/photos/01-hero.jpg" alt="Cargo ship crossing the sea at dusk" fetchpriority="high"></div>
     </figure>
     <div class="hero-shade" aria-hidden="true"></div>
@@ -178,7 +175,7 @@
       </div>
       <div class="route-cards">
         <article class="route-card rv" data-route-card="il">
-          <figure class="ph" data-slot="02" data-ph="Israel route · 4:3 · parcel being collected outside a home in Israel"><div class="par" data-parallax="0.08"><img decoding="async" class="photo" src="assets/photos/02-route-israel.jpg" alt="" loading="lazy"></div></figure>
+          <figure class="ph"><div class="par" data-parallax="0.08"><img decoding="async" class="photo" src="assets/photos/02-route-israel.jpg" alt="" loading="lazy"></div></figure>
           <div class="route-card-in">
             <p class="route-name"><span data-i18n="r.il">Israel</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span data-i18n="r.lk">Sri Lanka</span></p>
             <dl class="facts">
@@ -189,7 +186,7 @@
           </div>
         </article>
         <article class="route-card rv" data-route-card="ph">
-          <figure class="ph" data-slot="03" data-ph="Philippines route · 4:3 · parcel being collected outside a home in the Philippines"><div class="par" data-parallax="0.08"><img decoding="async" class="photo" src="assets/photos/03-route-philippines.jpg" alt="" loading="lazy"></div></figure>
+          <figure class="ph"><div class="par" data-parallax="0.08"><img decoding="async" class="photo" src="assets/photos/03-route-philippines.jpg" alt="" loading="lazy"></div></figure>
           <div class="route-card-in">
             <p class="route-name"><span data-i18n="r.il">Israel</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span data-i18n="r.ph">Philippines</span></p>
             <dl class="facts">
@@ -232,8 +229,8 @@
   <!-- THE DOORSTEP: full-screen moment -->
   <section class="moment" id="doorstep" aria-labelledby="m-title" data-moment>
     <div class="m-pin">
-      <figure class="ph ph-dark m-frame" data-slot="05" data-ph="The doorstep · wide 16:9 + tall 9:16 · Janath Cargo delivery reaching a Sri Lankan family at their door">
-        <div class="m-media"><img decoding="async" class="photo" src="assets/photos/05-doorstep.jpg" data-tall="assets/photos/05-doorstep-tall.jpg" alt="A Janath Cargo courier hands a parcel to a family at their front door in Sri Lanka." data-i18n-alt="m.alt" data-ph-src="assets/photos/05-doorstep-ph.jpg" data-ph-tall="assets/photos/05-doorstep-ph-tall.jpg" loading="lazy"></div>
+      <figure class="ph ph-dark m-frame">
+        <div class="m-media"><img decoding="async" class="photo" src="assets/photos/05-doorstep.jpg" data-tall="assets/photos/05-doorstep-tall.jpg" alt="A parcel being handed to a family at home" data-i18n-alt="m.alt" loading="lazy"></div>
       </figure>
       <div class="m-shade" aria-hidden="true"></div>
       <div class="wrap m-copy">
@@ -271,7 +268,7 @@
   <!-- ABOUT -->
   <section class="section about" id="about" aria-labelledby="a-title">
     <div class="wrap about-grid">
-      <figure class="ph about-media rv" data-slot="04" data-ph="About · portrait 4:5 · Janath and the team, or the van at the warehouse"><div class="par" data-parallax="0.1"><img decoding="async" class="photo" src="assets/photos/04-about.jpg" alt="" loading="lazy"></div></figure>
+      <figure class="ph about-media rv"><div class="par" data-parallax="0.1"><img decoding="async" class="photo" src="assets/photos/04-about.jpg" alt="" loading="lazy"></div></figure>
       <div class="about-copy">
         <p class="label rv" data-i18n="a.label">About Janath Cargo</p>
         <h2 class="h2 rv" id="a-title" data-i18n="a.title">More than a box<span class="amb">.</span></h2>
@@ -316,7 +313,7 @@
       </div>
       <aside class="nosend rv" id="items" aria-labelledby="ns-title">
         <span class="nosend-i"><svg class="i" aria-hidden="true"><use href="#i-ban"/></svg></span>
-        <h3 id="ns-title" data-i18n="ns.title">Items we can't send</h3>
+        <h3 id="ns-title" data-i18n="ns.title">Ask before you pack</h3>
         <p data-i18n="ns.add">Before packing, send us a list of what is inside your box so we can check whether it can travel.</p>
         <a class="link" data-wa="item" href="https://wa.me/972547415262" target="_blank" rel="noopener"><span data-i18n="ns.ask">Not sure about an item? Ask us</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </aside>
@@ -410,7 +407,7 @@
   <!-- CONTACT -->
   <section class="contact" id="contact" aria-labelledby="c-title">
     <h2 class="sr-only" id="c-title" data-i18n="c.big">From your doorstep. To theirs.</h2>
-    <div class="c-band" aria-hidden="true"><p class="mega" data-scrub><span data-i18n="c.big">From your doorstep. To theirs.</span></p></div>
+    <div class="c-band" aria-hidden="true"><p class="mega"><span data-i18n="c.big">From your doorstep. To theirs.</span></p></div>
     <div class="wrap c-grid">
       <div class="c-copy">
         <p class="label label-light rv" data-i18n="c.label">Contact</p>
@@ -441,7 +438,7 @@
       <p class="ft-h" data-i18n="nav.help">Help</p>
       <a href="#portal" data-i18n="w.tabTrack">Track a parcel</a>
       <a href="#help" data-i18n="f.questions">Questions</a>
-      <a href="#items" data-i18n="ns.title">Items we can't send</a>
+      <a href="#items" data-i18n="ns.title">Ask before you pack</a>
     </nav>
     <nav class="ft-col" aria-label="Company">
       <p class="ft-h" data-i18n="f.company">Company</p>
@@ -450,7 +447,7 @@
       <a href="#offices" data-i18n="o.label">Offices</a>
     </nav>
     <div class="ft-col">
-      <p class="ft-h" data-i18n="f.follow">Follow</p>
+      <p class="ft-h" data-i18n="f.follow">Stay in touch</p>
       <a href="#updates"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="up.foot">Email updates</span></a>
       <a href="https://wa.me/972547415262" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
     </div>

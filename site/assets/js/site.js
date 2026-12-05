@@ -164,6 +164,7 @@
     }), { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
     reveals.forEach((el) => io.observe(el));
   } else reveals.forEach((el) => el.classList.add('in'));
+  root.classList.add('reveal-ready');
 
   /* ---------- updates sign-up ---------- */
   // Posts to the Janath Cargo API (server/), which saves the sign-up and sends the welcome email.
@@ -323,7 +324,7 @@
   const setVar = (k, v) => { if (mVals[k] !== v) { mVals[k] = v; moment.style.setProperty(k, v); } };
   function setMomentMode() {
     if (!moment) return;
-    momentLive = !reduce.matches;
+    momentLive = !reduce.matches && route !== 'ph';
     moment.classList.toggle('live', momentLive);
     if (!momentLive) ['--mi-x', '--mi-y', '--mi-r', '--ms', '--mt-o', '--mt-y'].forEach((v) => { moment.style.removeProperty(v); delete mVals[v]; });
   }
