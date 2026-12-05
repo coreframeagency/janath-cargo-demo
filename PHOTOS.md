@@ -1,22 +1,15 @@
-# Janath Cargo website — photo slots
+# Janath Cargo website photographs
 
-Each slot shows a grey placeholder with its number and a short brief until a photo is added.
+The current public site uses a ship image in the hero and illustrative licensed photographs for the routes, about section and doorstep. These pictures do not show Janath Cargo staff, vehicles, customers or shipments. Sources for the licensed pictures are in `README.md`.
 
-**In place (12 Nov 2026):** 01 hero, 02 Israel route, 03 Philippines route, 04 About (a sender packing a Janath box at home), 05 doorstep (wide and tall). The share preview image (`site/assets/img/og.png`) is a crop of the doorstep photo. A real photo of Janath or his van can replace 04 later.
+When Janath Cargo supplies approved real photographs, replace these files while retaining their names:
 
-**To add a photo:** save a JPG into `site/assets/photos/` with the exact file name below and push. The page picks it up automatically; no code changes.
+| File | Page placement | Preferred subject |
+|---|---|---|
+| `site/assets/photos/01-hero.jpg` | Hero | Real Janath cargo operation, with enough calm space for the contact card; the mobile layout shows this image in a shallow wide strip. |
+| `site/assets/photos/02-route-israel.jpg` | Sri Lanka route card | Collection from a customer's home in Israel, with consent. |
+| `site/assets/photos/03-route-philippines.jpg` | Philippines route card | A relevant collection or shipment, with consent. |
+| `site/assets/photos/04-about.jpg` | About | The Janath Cargo team, van or warehouse. |
+| `site/assets/photos/05-doorstep.jpg` | Full-width doorstep section and social preview | A real delivery, with permission from everyone pictured. |
 
-| Slot | File name | Where on the page | Shape · minimum size | What to show |
-|---|---|---|---|---|
-| 01 | `01-hero.jpg` | Hero, behind the headline and quote card | 16:9 · 2400×1350 | Container ship, port or a loaded delivery van at dusk. Keep the left side calm and dark: the white headline sits there. The quote card covers the right-centre. |
-| 02 | `02-route-israel.jpg` | Routes, Israel card | 16:9 · 1600×900 | A parcel being collected outside a home in Israel. |
-| 03 | `03-route-philippines.jpg` | Routes, Philippines card | 16:9 · 1600×900 | A parcel being collected outside a home in the Philippines. |
-| 04 | `04-about.jpg` | About Janath Cargo | 4:5 · 1200×1500 | Janath and the team, or the van at the warehouse. A real photo works best here. |
-| 05 | `05-doorstep.jpg` + `05-doorstep-tall.jpg` | Full-screen section after "How it works" | Wide 16:9 · 2400×1350, and tall 9:16 · 1080×1920 for phones | The money shot: a Janath Cargo courier (white polo, logo on the chest) handing a box to a Sri Lankan family at their front door. Family in the doorway right of centre; bottom-left calm and darker for the headline. Phones use the tall file when it exists, otherwise a crop of the wide one. |
-The route map in "How it works" and the customer-portal phone screens need no photos: the map is drawn from coastline data and the phones show the real portal screens with sample data.
-
-## Rules
-
-- Use photos Janath Cargo owns, or images licensed for commercial use.
-- Generated or stock images must not be presented as Janath Cargo's own staff, vehicles, warehouse, customers or deliveries. Slot 04 should be a real photo.
-- Export as JPG, quality around 80, ideally under 400 KB each.
+Photographs should be licensed for commercial use and must not be described as Janath Cargo operations unless they genuinely are. The route map and portal screens are separate assets. The customer portal screens contain sample data and are marked as a preview on the page.
