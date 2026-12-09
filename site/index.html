@@ -18,10 +18,10 @@
 <meta property="og:url" content="https://janath-cargo-site.onrender.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/figtree.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=hero2">
+<link rel="stylesheet" href="assets/css/site.css?v=heroC">
 <script>document.documentElement.className='js';try{var q=new URLSearchParams(location.search),r=q.get('to')||q.get('from')||localStorage.getItem('jc-route');if(r)document.documentElement.dataset.route=r==='ph'?'ph':'il'}catch(e){}</script>
 <script src="assets/js/i18n.js" defer></script>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=heroC" defer></script>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -102,6 +102,7 @@
       <div class="par" data-parallax="0.12"><img decoding="async" class="photo" src="assets/photos/01-hero.jpg" alt="Cargo ship crossing the sea at dusk" fetchpriority="high"></div>
     </figure>
     <div class="hero-shade" aria-hidden="true"></div>
+    <p class="hero-tag" aria-hidden="true"><span data-desk="il" data-i18n="r.ilFull">Israel → Sri Lanka</span><span data-desk="ph" data-i18n="r.phFull">Israel → Philippines</span></p>
     <div class="wrap hero-in">
       <div class="hero-copy load-rise">
         <div class="route-pick route-pick-hero" role="radiogroup" aria-label="Send to" data-i18n-aria="u.from">
@@ -110,18 +111,9 @@
         </div>
         <h1 class="display" id="hero-title" data-i18n="hero.title">Cargo from Israel,<br>delivered to their door.</h1>
         <p class="hero-lede" data-i18n="hero.lede" data-routed>Meet Janath Cargo. Door-to-door cargo from your home in Israel to your loved ones in Sri Lanka.</p>
-        <a class="btn btn-amber" data-wa="hello" href="https://wa.me/972547415262" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="hero.cta">Ask about sending a box</span></a>
-        <ul class="trust">
-          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="trust.since">Since 2008</span></li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="trust.tax">Registered with the Israel Tax Authority</span></li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="trust.base">Based in Ramla, Israel</span></li>
-        </ul>
-      </div>
-
-      <div class="card-action call-card load-rise" id="call">
-        <h2 class="call-t" data-i18n="call.title">Speak to our team</h2>
-        <p class="qnote" data-i18n="call.sub">Message us on WhatsApp or call. We reply in Sinhala or English.</p>
-        <div class="desk" data-desk="il">
+        <div class="hero-lines" id="call">
+          <p class="hl-sub" data-i18n="call.sub">Message us on WhatsApp or call. We reply in Sinhala or English.</p>
+          <div class="desk" data-desk="il">
           <p class="desk-h"><span data-i18n="call.deskIl">Israel team · Sri Lanka route</span></p>
           <ul class="desk-list">
           <li class="desk-row">
@@ -140,7 +132,7 @@
           </li>
           </ul>
         </div>
-        <div class="desk" data-desk="ph">
+          <div class="desk" data-desk="ph">
           <p class="desk-h"><span data-i18n="call.deskPh">Israel team · Philippines route</span></p>
           <ul class="desk-list">
           <li class="desk-row">
@@ -159,8 +151,16 @@
           </li>
           </ul>
         </div>
-        <p class="call-foot"><svg class="i" aria-hidden="true"><use href="#i-box"/></svg><span data-i18n="call.track">Tracking a parcel? Send your receipt number on WhatsApp.</span></p>
+          <p class="call-foot"><svg class="i" aria-hidden="true"><use href="#i-box"/></svg><span data-i18n="call.track">Tracking a parcel? Send your receipt number on WhatsApp.</span></p>
+        </div>
+        <ul class="trust">
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="trust.since">Since 2008</span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="trust.tax">Registered with the Israel Tax Authority</span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="trust.base">Based in Ramla, Israel</span></li>
+        </ul>
       </div>
+
+      
     </div>
   </section>
 

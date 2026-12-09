@@ -119,7 +119,13 @@
     requestUpdate(true);
   }
   function setLang(next, remember) { lang = next === 'si' && Object.keys(SI).length ? 'si' : 'en'; if (remember) store.set('jc-lang', lang); render(); }
-  function setRoute(next, remember) { route = next === 'ph' ? 'ph' : 'il'; if (remember) store.set('jc-route', route); render(); }
+  function setRoute(next, remember) {
+    const prev = route; route = next === 'ph' ? 'ph' : 'il'; if (remember) store.set('jc-route', route); render();
+    // small visible change when the route switches: hero numbers, lede and photo tag ease in
+    if (prev !== route && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      $$('.hero-lines, .hero-lede, .hero-tag').forEach((el) => el.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.2,.7,.2,1)' }));
+    }
+  }
 
   /* ---------- header, menu, route buttons ---------- */
   const head = document.querySelector('[data-head]');

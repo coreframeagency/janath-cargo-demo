@@ -605,3 +605,41 @@ html[lang="si"] .h2,html[lang="si"] .call-t{font-family:"Noto Sans Sinhala",var(
   .stats{max-width:360px}
 }
 @media (max-width:760px){.stats{max-width:none}}
+
+/* Hero C: numbers live in the hero copy, the photo stays uncovered */
+.hero-in{grid-template-columns:minmax(0,1fr)}
+.hero-copy{max-width:560px}
+.hero-copy .display{font-size:clamp(40px,4vw,60px)}
+.hero-lines{width:100%;display:flex;flex-direction:column;gap:8px}
+.hl-sub{font-size:14px;color:var(--on-dark)}
+.hero-lines .desk{margin-top:8px}
+.hero-lines .desk-h{color:var(--sky);font-size:12px;margin-bottom:8px}
+.hero-lines .desk-row{flex-wrap:nowrap;padding:14px 0;border-top:1px solid rgba(231,244,250,.24)}
+.hero-lines .desk-row:last-child{border-bottom:1px solid rgba(231,244,250,.24)}
+.hero-lines .desk-num{color:var(--white);font-size:22px;letter-spacing:-.02em}
+.hero-lines .desk-num:hover{color:var(--sky)}
+.hero-lines .btn-line{background:transparent;color:var(--white);border-color:rgba(231,244,250,.4)}
+.hero-lines .btn-line:hover{border-color:var(--white)}
+.hero-lines .call-foot{margin-top:8px;color:var(--on-dark);font-size:13px}
+.hero-lines .call-foot .i{color:var(--sky)}
+.hero-tag{position:absolute;z-index:4;right:var(--gutter);bottom:24px;margin:0;padding:8px 16px;background:rgba(11,26,46,.72);color:var(--white);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border-left:2px solid var(--amber)}
+@media (min-width:761px){
+  .hero-media{left:50%;opacity:1}
+  .hero-media .par{inset:-4% 0}
+  .hero-media .photo{object-position:calc(50% + var(--hero-x,0px)) 50%;transition:object-position .8s cubic-bezier(.2,.7,.2,1)}
+  html[data-route="ph"] .hero-media .photo{object-position:calc(60% + var(--hero-x,0px)) 50%}
+  .hero-shade{inset:0 50% 0 0}
+}
+@media (min-width:761px) and (max-width:1100px){
+  .hero-lines .desk-row{flex-wrap:wrap}
+  .hero-lines .desk-act{width:100%}
+  .hero-lines .desk-act .btn-amber{flex:1}
+}
+@media (max-width:760px){
+  .hero-tag{top:calc(clamp(210px,48vw,310px) - 48px);bottom:auto;right:16px}
+  .hero-lines .desk-num{font-size:19px}
+  .hero-lines .btn-line span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .hero-lines .btn-line{padding:0 12px}
+}
+@media (max-width:560px){.hero-tag{top:calc(clamp(216px,58vw,286px) - 48px)}}
+@media (min-width:761px) and (max-width:1100px){.hero-copy{max-width:calc(50vw - 72px)}.hero-lines .desk-num{font-size:20px}}
