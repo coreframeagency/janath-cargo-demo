@@ -594,3 +594,14 @@ html[lang="si"] .h2,html[lang="si"] .call-t{font-family:"Noto Sans Sinhala",var(
   .desk-act .btn{flex:1}
 }
 @media (prefers-reduced-motion:reduce){.hero-media .photo{transition:none}}
+
+/* Unslop pass: one corner language, full-width office row */
+.nosend,.nosend-i,.qa-ic,.ph,.ph .photo{border-radius:0}
+.office-grid{grid-template-columns:minmax(0,1fr)}
+@media (min-width:761px){
+  .office{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:start;padding:32px}
+  .office dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+  .office dl>div{border-top:0;padding-top:0;margin-top:0}
+  .stats{max-width:360px}
+}
+@media (max-width:760px){.stats{max-width:none}}
