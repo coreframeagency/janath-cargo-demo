@@ -303,9 +303,9 @@
     const c = fmtC(cam.x, cam.y);
     if (coords.textContent !== c) coords.textContent = c;
   }
-  // The scroll animation runs for Israel → Sri Lanka only; Israel → Philippines shows a still map.
+  // The scroll animation runs for both routes; small screens and reduced motion get a still map.
   function setJourneyMode() {
-    pinned = wide.matches && !reduce.matches && route === 'il';
+    pinned = wide.matches && !reduce.matches;
     journeyEl.classList.toggle('static', !pinned);
     if (!pinned) steps.forEach((s) => s.classList.add('on'));
     lastMap = ''; stepIdx = -1;
@@ -317,7 +317,7 @@
       if (!en[0].isIntersecting) return;
       mio.disconnect();
       const t0 = performance.now();
-      const tick = (t) => { staticArc = smooth(clamp((t - t0) / 1800, 0, 1)); if (!pinned) drawMap(toCam(STATIC_FOCUS[route]), route === 'ph' ? 1 : staticArc); if (staticArc < 1) requestAnimationFrame(tick); };
+      const tick = (t) => { staticArc = smooth(clamp((t - t0) / 1800, 0, 1)); if (!pinned) drawMap(toCam(STATIC_FOCUS[route]), staticArc); if (staticArc < 1) requestAnimationFrame(tick); };
       requestAnimationFrame(tick);
     }, { threshold: 0.35 });
     mio.observe(svg);
@@ -419,7 +419,7 @@
         stepsBox.style.setProperty('--p', ((idx + 1) / 4).toFixed(3));
       }
     } else if (full) {
-      drawMap(toCam(STATIC_FOCUS[route]), route === 'ph' ? 1 : staticArc);
+      drawMap(toCam(STATIC_FOCUS[route]), staticArc);
     }
     drawMoment(y);
 
