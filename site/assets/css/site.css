@@ -434,7 +434,7 @@ html[lang="si"] .nosend h3,html[lang="si"] .office h3{font-size:24px;line-height
   .m-copy{padding-bottom:40px}
 }
 @media (max-aspect-ratio:4/5){
-  .m-frame .photo{object-position:60% 50%}
+  .m-frame .photo{object-position:68% 50%}
   .m-shade{background:linear-gradient(0deg,rgba(11,26,46,.9) 0%,rgba(11,26,46,.5) 28%,rgba(11,26,46,0) 52%)}
 }
 @media (max-width:560px){
