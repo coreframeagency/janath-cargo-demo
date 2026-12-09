@@ -605,28 +605,3 @@ html[lang="si"] .h2,html[lang="si"] .call-t{font-family:"Noto Sans Sinhala",var(
   .stats{max-width:360px}
 }
 @media (max-width:760px){.stats{max-width:none}}
-
-/* Hero v3: ship sails above, call card docks over the hero's bottom edge */
-@media (min-width:761px){
-  .hero,html.sda .hero{overflow:visible}
-  .hero-media{overflow:hidden}
-  .hero-media .par{inset:-4% 0}
-  .hero-media .photo{object-position:calc(50% + var(--hero-x,0px)) 22%}
-  .hero-in{align-items:center}
-  .call-card{align-self:end;z-index:6;margin-bottom:-216px;padding:24px 28px;gap:4px;box-shadow:0 24px 48px -24px rgba(11,26,46,.45)}
-  .call-card .qnote{font-size:14px}
-  .call-card .desk{margin-top:8px}
-  .call-card .desk-row{flex-wrap:nowrap;padding:10px 0}
-  .call-card .desk-num{font-size:20px}
-  .call-card .desk-act .btn{min-height:40px}
-  .call-card .desk-act .btn-line span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .call-card .desk-act .btn-line{padding:0 12px}
-  .call-card .call-foot{margin-top:8px;font-size:13px}
-  .hero + .section{padding-top:clamp(240px,20vw,288px)}
-}
-@media (min-width:761px) and (max-width:1100px){
-  .call-card .desk-row{flex-wrap:wrap}
-  .call-card .desk-act{width:100%}
-  .call-card .desk-act .btn-amber{flex:1}
-  .hero-media .photo{object-position:35% 22%}
-}
