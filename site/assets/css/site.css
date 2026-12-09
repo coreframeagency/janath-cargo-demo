@@ -518,7 +518,7 @@ html[data-route="ph"] a[href="#reviews"]{display:none}
 .card-action{border-radius:0;box-shadow:0 24px 48px -32px rgba(0,0,0,.4)}
 .hero{background:var(--hero-paper)}
 .hero-media{left:60%;right:0;opacity:.85}
-.hero-media .photo{object-position:calc(50% + var(--hero-x,0px)) 58%;transition:object-position .45s ease-out}
+.hero-media .photo{object-position:calc(50% + var(--hero-x,0px)) 50%;transition:object-position .45s ease-out}
 .hero-shade{background:var(--hero-wash);inset:0 40% 0 0}
 .hero-in{grid-template-columns:minmax(0,1fr) minmax(340px,420px);gap:clamp(28px,4vw,72px);min-height:610px;padding-block:72px}
 .hero-copy{min-width:0;width:100%;max-width:650px;padding-right:clamp(12px,2vw,28px)}
@@ -565,7 +565,7 @@ html[lang="si"] .h2,html[lang="si"] .call-t{font-family:"Noto Sans Sinhala",var(
   .review-feature{grid-template-columns:1fr;gap:32px}
   .review-feature .review-invite{border-left:0;border-top:1px solid var(--rule);padding:24px 0 0}
   .hero-media{inset:0 0 auto;height:clamp(210px,48vw,310px);opacity:1}
-  .hero-media .photo{object-position:50% 66%}
+  .hero-media .photo{object-position:50% 42%}
   .hero-shade{display:none}
   .hero-in{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:32px;padding-top:clamp(238px,52vw,340px);padding-bottom:48px}
   .hero-copy{gap:20px;padding-right:0}
