@@ -18,10 +18,11 @@
 <meta property="og:url" content="https://janath-cargo-site.onrender.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/figtree.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=photos1">
+<link rel="preload" href="assets/fonts/noto-sans-sinhala.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=nav2">
 <script>document.documentElement.className='js';try{var q=new URLSearchParams(location.search),r=q.get('to')||q.get('from')||localStorage.getItem('jc-route');if(r)document.documentElement.dataset.route=r==='ph'?'ph':'il'}catch(e){}</script>
-<script src="assets/js/i18n.js" defer></script>
-<script src="assets/js/site.js?v=mapph" defer></script>
+<script src="assets/js/i18n.js?v=nav2" defer></script>
+<script src="assets/js/site.js?v=nav2" defer></script>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -46,16 +47,6 @@
 
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-<div class="util" role="region" aria-label="Contact and language" data-i18n-aria="u.region">
-  <div class="wrap util-in">
-    <div class="util-r">
-      <a class="util-link" data-desk="il" href="tel:+972547415262"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>+972 54-741-5262</span></a>
-      <a class="util-link" data-desk="ph" href="tel:+972545825163"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>+972 54-582-5163</span></a>
-      <button class="util-lang" type="button" data-lang-toggle><svg class="i" aria-hidden="true"><use href="#i-lang"/></svg><span class="lang-label" lang="si">සිංහල</span></button>
-    </div>
-  </div>
-</div>
-
 <header class="hd" data-head>
   <div class="hd-in wrap">
     <a class="brand" href="#top">
@@ -67,12 +58,15 @@
       <a href="#portal" data-i18n="nav.track">Parcel updates</a>
       <a href="#about" data-i18n="nav.about">About</a>
       <a href="#help" data-i18n="nav.help">Help</a>
-      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <a href="#updates" data-signup-link data-i18n="nav.signup">Sign up</a>
     </nav>
     <div class="hd-act">
-      <a class="btn btn-line btn-s hd-cta hd-signup" href="#updates" data-signup-link><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="up.cta">Sign up</span></a>
-      <a class="btn btn-amber btn-s hd-cta" href="#call" data-quote-link><span data-i18n="cta.quote">Call or WhatsApp</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu" data-i18n-aria="menu"><span></span><span></span></button>
+      <div class="lang-sw" role="group" aria-label="Language" data-i18n-aria="lang.group">
+        <button type="button" lang="en" data-lang-set="en" aria-pressed="true">EN</button>
+        <button type="button" lang="si" data-lang-set="si" aria-pressed="false">සිං</button>
+      </div>
+      <a class="hd-cta" href="#call" data-quote-link><span data-i18n="nav.talk">Talk to us</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu" data-i18n-aria="menu"><span class="menu-w" data-i18n="menu.w">Menu</span><span class="menu-x" aria-hidden="true"></span></button>
     </div>
   </div>
   <nav class="mnav" id="mnav" aria-label="Mobile" hidden>
@@ -88,8 +82,7 @@
     <a href="#contact" data-i18n="nav.contact">Contact</a>
     <a href="#updates" data-signup-link><span data-i18n="up.ctaLong">Sign up for updates</span></a>
     <div class="mnav-foot">
-      <button class="lang" type="button" data-lang-toggle><span class="lang-label" lang="si">සිංහල</span></button>
-      <a class="btn btn-amber" href="#call" data-quote-link><span data-i18n="cta.quote">Call or WhatsApp</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-amber" href="#call" data-quote-link><span data-i18n="nav.talk">Talk to us</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </nav>
 </header>
@@ -449,5 +442,17 @@
     <p><span data-i18n="f.credit">Website by</span> <a href="https://coreframe.agency" target="_blank" rel="noopener">COREFRAME</a></p>
   </div>
 </footer>
+<div class="lang-gate" data-lang-gate hidden>
+  <div class="lg-card" role="dialog" aria-modal="true" aria-labelledby="lg-t">
+    <picture><source srcset="assets/img/logo-symbol.webp" type="image/webp"><img decoding="async" src="assets/img/logo-symbol.png" width="49" height="80" alt=""></picture>
+    <p class="lg-t" id="lg-t">Choose your language</p>
+    <p class="lg-t lg-si" lang="si">භාෂාව තෝරන්න</p>
+    <div class="lg-btns">
+      <button type="button" data-lang-pick="en" lang="en">English</button>
+      <button type="button" data-lang-pick="si" lang="si">සිංහල</button>
+    </div>
+    <p class="lg-note">You can change this any time at the top of the page.</p>
+  </div>
+</div>
 </body>
 </html>

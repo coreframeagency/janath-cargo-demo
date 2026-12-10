@@ -643,3 +643,110 @@ html[lang="si"] .h2,html[lang="si"] .call-t{font-family:"Noto Sans Sinhala",var(
 }
 @media (max-width:560px){.hero-tag{top:calc(clamp(216px,58vw,286px) - 48px)}}
 @media (min-width:761px) and (max-width:1100px){.hero-copy{max-width:calc(50vw - 72px)}.hero-lines .desk-num{font-size:20px}}
+
+/* ===== Header v2: one quiet row — wordmark, plain links, language, one action ===== */
+.hd{border-bottom:1px solid var(--line);box-shadow:none}
+.hd.raised{box-shadow:none;border-bottom-color:var(--line-2)}
+.hd-in{gap:40px}
+.brand{margin-right:0}
+.nav{flex:1;justify-content:center;gap:32px}
+.nav a{font-size:15px;font-weight:500;color:var(--muted);padding:8px 0;white-space:nowrap;transition:color .2s}
+.nav a::after{height:1px;background:var(--navy);bottom:2px;transition:none}
+.nav a:hover{color:var(--navy)}
+.nav a:hover::after{transform:scaleX(0)}
+.nav a.on{color:var(--navy)}
+.nav a.on::after{transform:scaleX(1)}
+.hd-act{gap:16px;margin-left:auto}
+.lang-sw{display:inline-flex;border:1px solid var(--line-2)}
+.lang-sw button{appearance:none;border:0;background:none;min-width:40px;height:32px;padding:0 10px;font:600 13px/1 var(--body);color:var(--muted);cursor:pointer}
+.lang-sw button[lang="si"]{font-family:"Noto Sans Sinhala",var(--body);font-weight:500;font-size:14px}
+.lang-sw button[aria-pressed="true"]{background:var(--navy);color:var(--white)}
+.lang-sw button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.hd-cta{display:inline-flex;align-items:center;height:40px;padding:0 20px;background:var(--navy);color:var(--white);font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s}
+.hd-cta:hover{background:var(--ink)}
+.menu-btn{display:none;width:auto;height:40px;padding:0 16px;border:1px solid var(--line-2);border-radius:0;font:600 14px/1 var(--body);color:var(--navy)}
+.menu-btn span.menu-x{display:none}
+.menu-btn[aria-expanded="true"]{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.mnav{background:var(--white)}
+.mnav>a{font-size:22px;font-weight:600;padding:16px 0}
+.mnav-route{border-radius:0}
+@media (max-width:1100px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex;align-items:center}
+  .hd-in{gap:16px}
+}
+@media (max-width:560px){
+  .hd-cta{display:none}
+  .hd-act{gap:8px}
+  .brand-name{display:inline}
+}
+@media (max-width:360px){.brand-name{display:none}}
+
+/* ===== First-visit language chooser ===== */
+.lang-gate{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:24px;background:rgba(11,26,46,.72);opacity:0;transition:opacity .25s}
+.lang-gate.in{opacity:1}
+.lang-gate[hidden]{display:none}
+html.gate-open,html.gate-open body{overflow:hidden}
+.lg-card{width:min(400px,100%);background:var(--white);color:var(--navy);padding:40px 32px 32px;text-align:center;transform:translateY(8px);transition:transform .3s var(--ease)}
+.lang-gate.in .lg-card{transform:none}
+.lg-card img{height:56px;width:auto;margin:0 auto 24px}
+.lg-t{font:600 22px/1.3 var(--body);letter-spacing:-.02em;margin:0}
+.lg-si{font-family:"Noto Sans Sinhala",var(--body);font-weight:500;font-size:20px;letter-spacing:0;color:var(--muted);margin-top:4px}
+.lg-btns{display:grid;gap:8px;margin-top:32px}
+.lg-btns button{height:56px;border:1px solid var(--line-2);background:var(--white);color:var(--navy);font:600 18px/1 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.lg-btns button[lang="si"]{font-family:"Noto Sans Sinhala",var(--body);font-weight:500;font-size:19px}
+.lg-btns button:hover,.lg-btns button:focus-visible{background:var(--navy);color:var(--white);border-color:var(--navy);outline:none}
+.lg-note{font-size:13px;color:var(--faint);margin:24px 0 0}
+
+/* ===== Sinhala: calmer type — lighter weight, no tight tracking, more line space ===== */
+html[lang="si"] *{letter-spacing:0!important}
+html[lang="si"] body{font-size:16px;line-height:1.75}
+html[lang="si"] .display,html[lang="si"] .h2,html[lang="si"] .call-t,html[lang="si"] .route-name,html[lang="si"] .mega,html[lang="si"] .step-t,html[lang="si"] .feat h3,html[lang="si"] .nosend h3,html[lang="si"] .office h3,html[lang="si"] .qa summary,html[lang="si"] .m-line,html[lang="si"] .mnav>a{font-weight:500}
+html[lang="si"] .display{font-size:clamp(30px,3.2vw,48px);line-height:1.4}
+html[lang="si"] .h2{font-size:clamp(24px,2.4vw,36px);line-height:1.45}
+html[lang="si"] .mega{font-size:clamp(34px,5.2vw,80px);line-height:1.3}
+html[lang="si"] .m-line{font-size:clamp(24px,2.4vw,36px);line-height:1.45}
+html[lang="si"] .route-name{font-size:22px}
+html[lang="si"] .step-t{font-size:18px;line-height:1.45}
+html[lang="si"] .qa summary{font-size:17px;line-height:1.6}
+html[lang="si"] .lede,html[lang="si"] .hero-lede{font-size:clamp(16px,1.3vw,18px);line-height:1.8}
+html[lang="si"] .label,html[lang="si"] .eyebrow,html[lang="si"] .desk-h,html[lang="si"] .route-pick-k{text-transform:none;font-size:14px}
+html[lang="si"] .hl-sub,html[lang="si"] .call-foot,html[lang="si"] .trust{font-size:14px;line-height:1.7}
+html[lang="si"] .nav{gap:24px}
+html[lang="si"] .nav a{font-size:15px}
+html[lang="si"] .hd-cta{font-size:14px}
+html[lang="si"] .mnav>a{font-size:19px;line-height:1.5}
+html[lang="si"] .btn{line-height:1.4}
+@media (max-width:760px){
+  html[lang="si"] .display{font-size:clamp(26px,7vw,34px)}
+  html[lang="si"] .h2{font-size:clamp(22px,6vw,28px)}
+  html[lang="si"] .mega{font-size:clamp(30px,8.6vw,44px)}
+}
+
+/* ===== Route map: scroll animation on tablet and phone (map on top, steps below) ===== */
+.journey.narrow:not(.static){height:360vh}
+.journey.narrow:not(.static) .j-map::after{background:linear-gradient(180deg,rgba(11,26,46,.1) 0%,rgba(11,26,46,0) 34%,rgba(11,26,46,.88) 50%,rgba(11,26,46,.98) 58%)}
+.journey.narrow:not(.static) .j-grid{align-items:flex-end;padding-bottom:max(32px,env(safe-area-inset-bottom))}
+.journey.narrow:not(.static) .j-copy{width:100%;max-width:560px}
+.journey.narrow:not(.static) .h2{font-size:clamp(26px,6.2vw,40px)}
+.journey.narrow:not(.static) .steps{margin:16px 0 12px}
+.journey.narrow:not(.static) .step{grid-template-columns:32px minmax(0,1fr);padding:8px 0 8px 16px}
+.journey.narrow:not(.static) .step-t{font-size:18px;line-height:1.3}
+.journey.narrow:not(.static) .step p{max-height:0;margin-top:0;overflow:hidden;font-size:15px;transition:max-height .45s var(--ease),margin .45s var(--ease)}
+.journey.narrow:not(.static) .step.on p{max-height:5em;margin-top:4px}
+.journey.narrow:not(.static) .j-coords{top:24px;bottom:auto}
+.journey.narrow:not(.static) .j-copy>.label,.journey.narrow:not(.static) .j-copy>.eyebrow{margin-bottom:4px}
+@media (max-height:700px){.journey.narrow:not(.static) .j-copy .link-arrow,.journey.narrow:not(.static) .j-copy>a{display:none}}
+.menu-btn{width:auto;min-width:0;background:var(--white)}
+.menu-btn span.menu-w{position:static;display:inline;height:auto;background:none;transform:none;left:auto;right:auto;top:auto}
+html[lang="si"] .menu-btn{font-family:"Noto Sans Sinhala",var(--body);font-weight:500}
+@media (max-width:560px){.menu-btn{padding:0 12px}.lang-sw button{min-width:36px;padding:0 8px}}
+@media (min-width:700px) and (max-width:1023px){.journey.narrow:not(.static) .j-map::after{background:linear-gradient(180deg,rgba(11,26,46,.1) 0%,rgba(11,26,46,0) 46%,rgba(11,26,46,.88) 62%,rgba(11,26,46,.98) 70%)}}
+html[lang="si"] .mega{font-size:clamp(32px,4.4vw,64px);line-height:1.35;font-weight:500}
+html[lang="si"] .review-feature blockquote{font-size:clamp(19px,1.7vw,25px);line-height:1.65;font-weight:500;max-width:40em}
+html[lang="si"] .label{font-size:14px;font-weight:500}
+@media (max-width:760px){html[lang="si"] .mega{font-size:clamp(28px,8vw,40px)}html[lang="si"] .review-feature blockquote{font-size:18px}}
+html[lang="si"] .mega{font-size:clamp(30px,3.6vw,52px);max-width:16em}
+@media (max-width:760px){html[lang="si"] .mega{font-size:clamp(26px,7.4vw,36px)}}
+.route-pick-hero button{white-space:nowrap}
+@media (max-width:1100px){html[lang="si"] .route-pick-hero button{font-size:13px;padding-inline:12px}}

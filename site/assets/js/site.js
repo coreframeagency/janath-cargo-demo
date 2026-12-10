@@ -104,6 +104,7 @@
     $$('[data-i18n-aria]').forEach((n) => { const v = lang === 'si' ? SI[n.dataset.i18nAria] : EN_ARIA[n.dataset.i18nAria]; if (v != null) n.setAttribute('aria-label', v); });
     $$('[data-i18n-alt]').forEach((n) => { const v = lang === 'si' ? SI[n.dataset.i18nAlt] : EN_ALT[n.dataset.i18nAlt]; if (v != null) n.setAttribute('alt', v); });
     document.title = lang === 'si' && SI['meta.title'] ? SI['meta.title'] : TITLE_EN;
+    $$('[data-lang-set]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.langSet === lang)));
     $$('[data-lang-toggle] .lang-label').forEach((l) => {
       if (lang === 'si') { l.textContent = 'English'; l.lang = 'en'; } else { l.textContent = 'සිංහල'; l.lang = 'si'; }
     });
@@ -156,6 +157,31 @@
     });
   });
   $$('[data-lang-toggle]').forEach((b) => b.addEventListener('click', () => setLang(lang === 'si' ? 'en' : 'si', true)));
+  $$('[data-lang-set]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.langSet, true)));
+  // First visit: ask which language to show, once, and remember it.
+  const gate = document.querySelector('[data-lang-gate]');
+  function openGate() {
+    if (!gate) return;
+    gate.hidden = false;
+    root.classList.add('gate-open');
+    requestAnimationFrame(() => gate.classList.add('in'));
+    const pref = (navigator.language || '').toLowerCase().startsWith('si') ? 'si' : 'en';
+    const first = gate.querySelector(`[data-lang-pick="${pref}"]`);
+    if (first) first.focus({ preventScroll: true });
+  }
+  function closeGate(pick) {
+    setLang(pick, true);
+    gate.classList.remove('in');
+    root.classList.remove('gate-open');
+    setTimeout(() => { gate.hidden = true; }, 260);
+  }
+  if (gate) {
+    gate.querySelectorAll('[data-lang-pick]').forEach((b) => b.addEventListener('click', () => closeGate(b.dataset.langPick)));
+    gate.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeGate('en');
+      if (e.key === 'Tab') { const bs = [...gate.querySelectorAll('button')]; const i = bs.indexOf(document.activeElement); e.preventDefault(); bs[(i + (e.shiftKey ? bs.length - 1 : 1)) % bs.length].focus(); }
+    });
+  }
 
   /* ---------- reveals ---------- */
   const reveals = $$('.rv');
@@ -283,7 +309,8 @@
   function drawMap(cam, arcP) {
     const cw = G.svgW, ch = G.svgH;
     if (!cw || !ch || !arc) return;
-    const st = pinned ? { x: cw * 0.46, y: ch * 0.14, w: cw * 0.5, h: ch * 0.74 } : { x: cw * 0.06, y: ch * 0.1, w: cw * 0.88, h: ch * 0.62 };
+    // wide: map on the right half; narrow (tablet, phone): map in the top part, steps below
+    const st = pinned ? (wide.matches ? { x: cw * 0.46, y: ch * 0.14, w: cw * 0.5, h: ch * 0.74 } : { x: cw * 0.08, y: ch * 0.1, w: cw * 0.84, h: ch * (cw >= 700 ? 0.44 : 0.34) }) : { x: cw * 0.06, y: ch * 0.1, w: cw * 0.88, h: ch * 0.62 };
     const s = Math.min(st.w / cam.w, st.h / cam.h);
     const vx = cam.x - (st.x + st.w / 2) / s, vy = cam.y - (st.y + st.h / 2) / s;
     const vb = `${vx.toFixed(2)} ${vy.toFixed(2)} ${(cw / s).toFixed(2)} ${(ch / s).toFixed(2)}`;
@@ -303,9 +330,10 @@
     const c = fmtC(cam.x, cam.y);
     if (coords.textContent !== c) coords.textContent = c;
   }
-  // The scroll animation runs for both routes; small screens and reduced motion get a still map.
+  // The scroll animation runs for both routes on every screen size; reduced motion gets a still map.
   function setJourneyMode() {
-    pinned = wide.matches && !reduce.matches;
+    pinned = !reduce.matches;
+    journeyEl.classList.toggle('narrow', !wide.matches);
     journeyEl.classList.toggle('static', !pinned);
     if (!pinned) steps.forEach((s) => s.classList.add('on'));
     lastMap = ''; stepIdx = -1;
@@ -491,6 +519,7 @@
     if (done) easeStop(); else ease.raf = requestAnimationFrame(easeStep);
   }
   function onWheel(e) {
+    if (root.classList.contains('gate-open')) { e.preventDefault(); return; }
     if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey) return;   // zoom and sideways scrolling stay native
     let dy = e.deltaY;
     if (!dy || Math.abs(e.deltaX) > Math.abs(dy)) return;
@@ -530,6 +559,7 @@
   lang = (urlLang || store.get('jc-lang')) === 'si' && Object.keys(SI).length ? 'si' : 'en';
   route = (urlRoute || store.get('jc-route')) === 'ph' ? 'ph' : 'il';
   if (urlLang) store.set('jc-lang', lang);
+  if (!urlLang && !store.get('jc-lang') && gate) openGate();
   if (urlRoute) store.set('jc-route', route);
   setSda();
   setSmooth();
