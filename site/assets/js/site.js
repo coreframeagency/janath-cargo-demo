@@ -568,7 +568,7 @@
   lang = (urlLang || store.get('jc-lang')) === 'si' && Object.keys(SI).length ? 'si' : 'en';
   route = (urlRoute || store.get('jc-route')) === 'ph' ? 'ph' : 'il';
   if (urlLang) store.set('jc-lang', lang);
-  if (!urlLang && !store.get('jc-lang') && gate) openGate();
+  if (!urlLang && !store.get('jc-lang') && gate && !/bot|crawl|spider|slurp|lighthouse|pagespeed|headless/i.test(navigator.userAgent)) openGate();
   if (urlRoute) store.set('jc-route', route);
   setSda();
   setSmooth();

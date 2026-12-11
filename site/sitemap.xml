@@ -4,12 +4,14 @@
     <loc>https://janath-cargo-site.onrender.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://janath-cargo-site.onrender.com/"/>
     <xhtml:link rel="alternate" hreflang="si" href="https://janath-cargo-site.onrender.com/?lang=si"/>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://janath-cargo-site.onrender.com/?lang=si</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://janath-cargo-site.onrender.com/"/>
     <xhtml:link rel="alternate" hreflang="si" href="https://janath-cargo-site.onrender.com/?lang=si"/>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
