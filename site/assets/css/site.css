@@ -272,7 +272,7 @@ html[lang="si"] .m-line{font-size:clamp(28px,2.8vw,42px);line-height:1.32;max-wi
 
 /* ---------- about ---------- */
 .about-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,6vw,96px);align-items:center}
-.about-media{aspect-ratio:4/5}
+.about-media{aspect-ratio:4/3}
 .about-copy .h2{margin-bottom:24px}
 .about-copy .lede{margin-bottom:24px;color:var(--navy);font-weight:500}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border-top:1px solid var(--line-2)}
