@@ -158,6 +158,15 @@
   });
   $$('[data-lang-toggle]').forEach((b) => b.addEventListener('click', () => setLang(lang === 'si' ? 'en' : 'si', true)));
   $$('[data-lang-set]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.langSet, true)));
+  // Track box: opens WhatsApp with the receipt number filled in (there is no online tracking system yet).
+  const trackForm = document.querySelector('[data-track]');
+  if (trackForm) trackForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const ref = trackForm.ref.value.trim(), err = trackForm.querySelector('.q-err');
+    if (!ref) { err.hidden = false; trackForm.ref.focus(); return; }
+    err.hidden = true;
+    window.open(waUrl(msg('track').replace('{ref}', ref)), '_blank', 'noopener');
+  });
   // First visit: ask which language to show, once, and remember it.
   const gate = document.querySelector('[data-lang-gate]');
   function openGate() {
