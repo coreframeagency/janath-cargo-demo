@@ -18,7 +18,7 @@ const icon = (n) => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICO
 const shell = (title, body, cls = '') => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>${esc(title)}</title>
-<link rel="icon" href="/assets/img/logo-symbol.png"><link rel="stylesheet" href="/assets/admin.css"></head>
+<link rel="icon" href="/assets/img/favicon-48.png"><link rel="stylesheet" href="/assets/admin.css"></head>
 <body class="${cls}">${body}</body></html>`;
 
 function login({ error }) {
@@ -26,7 +26,7 @@ function login({ error }) {
   return shell('Sign in · Janath Cargo', `
 <main class="auth">
   <div class="auth-card">
-    <img class="auth-logo" src="/assets/img/logo-primary.png" width="67" height="80" alt="Janath Cargo">
+    <img class="auth-logo" src="/assets/img/logo-mark.png" width="74" height="55" alt="Janath Cargo">
     <h1 class="h1">Dashboard<span class="amb">.</span></h1>
     <p class="muted">Sign in to see who has signed up for updates.</p>
     ${msg ? `<p class="alert" role="alert">${esc(msg)}</p>` : ''}
@@ -44,7 +44,7 @@ function dashboard({ siteUrl, email }) {
   return shell('Sign-ups · Janath Cargo', `
 <div class="app">
   <aside class="side">
-    <a class="brand" href="/admin"><span class="brand-mark"><img src="/assets/img/logo-symbol.png" width="16" height="26" alt=""></span><span>Janath Cargo</span></a>
+    <a class="brand" href="/admin"><span class="brand-mark"><img src="/assets/img/logo-mark.png" width="26" height="19" alt=""></span><span>Janath Cargo</span></a>
     <nav class="snav" aria-label="Dashboard">
       <a class="on" href="/admin" aria-current="page">${icon('users')}<span>Sign-ups</span></a>
       <p class="snav-h">With the full system</p>
@@ -138,7 +138,7 @@ function unsub({ state, lang, token, name, siteUrl }) {
   return shell(z(h) + ' · Janath Cargo', `
 <main class="auth" lang="${si ? 'si' : 'en'}">
   <div class="auth-card">
-    <img class="auth-logo" src="/assets/img/logo-primary.png" width="67" height="80" alt="Janath Cargo">
+    <img class="auth-logo" src="/assets/img/logo-mark.png" width="74" height="55" alt="Janath Cargo">
     <h1 class="h1">${esc(z(h))}</h1>
     <p class="muted">${esc(z(ptext))}</p>
     ${state === 'ask' ? `<form method="post" action="/unsubscribe?t=${encodeURIComponent(token)}" class="stack"><button class="btn btn-navy" type="submit">${esc(z(T.btn))}</button></form>` : ''}

@@ -74,7 +74,7 @@ function welcome(s, cfg) {
   const numsText = desk.map((d) => d[1]).join(' · ');
   const unsubUrl = `${cfg.apiUrl}/unsubscribe?t=${encodeURIComponent(s.unsub_token)}`;
   const site = cfg.siteUrl.replace(/\/$/, '');
-  const logo = `${site}/assets/img/logo-primary.png`;
+  const logo = `${site}/assets/img/logo-mark.png`;
   const photo = `${site}/assets/photos/05-doorstep.jpg`;
   const fn = firstName(s.name);
   const font = L === 'si'
@@ -97,7 +97,7 @@ a{color:#2071C9}
 <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:8px;overflow:hidden;">
   <tr><td style="background:#10243E;padding:24px 40px;" class="px">
     <table role="presentation" cellspacing="0" cellpadding="0" border="0"><tr>
-      <td style="background:#FFFFFF;border-radius:8px;padding:6px 10px;"><img src="${logo}" width="40" height="48" alt="Janath Cargo" style="display:block;border:0;width:40px;height:48px;"></td>
+      <td style="background:#FFFFFF;border-radius:8px;padding:6px 10px;"><img src="${logo}" width="56" height="42" alt="Janath Cargo" style="display:block;border:0;width:56px;height:42px;"></td>
       <td style="padding-left:14px;font-family:${font};font-size:13px;line-height:1.4;color:rgba(231,244,250,.72);">${esc(z(t.tagline))}</td>
     </tr></table>
   </td></tr>

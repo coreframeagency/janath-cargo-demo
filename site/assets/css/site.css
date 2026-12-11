@@ -782,3 +782,12 @@ html[lang="si"] .q-card strong{font-weight:500}
 .route-inc li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:6px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
 h3.route-name{margin:0}
 @media (max-width:640px){.q-row input{flex:0 0 auto;width:100%}}
+
+
+/* ---------- logo v2: J and wing mark ---------- */
+.brand img{height:36px;width:auto}
+.ft-logo{display:inline-flex;align-items:center;gap:16px;background:none;border-radius:0;padding:0;text-decoration:none;color:var(--white)}
+.ft-logo img{height:48px;width:auto}
+.ft-logo span{font:600 22px/1 var(--body);letter-spacing:.02em}
+.lg-card img{height:56px;width:auto}
+@media (max-width:760px){.brand img{height:32px}}

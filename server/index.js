@@ -144,7 +144,7 @@ async function route(req, res) {
   if (p === '/health') { let dbOk = false; try { dbOk = await db.ping(); } catch (e) { /* reported below */ } return json(res, dbOk ? 200 : 503, { ok: dbOk, db: db.kind, email: mail.kind }); }
   if (p === '/') return send(res, 302, '', { Location: '/admin' });
   if (p.startsWith('/assets/')) return serveStatic(res, p.slice('/assets/'.length));
-  if (p === '/favicon.ico') return serveStatic(res, 'img/logo-symbol.png');
+  if (p === '/favicon.ico') return serveStatic(res, 'img/favicon-48.png');
 
   /* sign-up from the website */
   if (p === '/api/subscribe') {
