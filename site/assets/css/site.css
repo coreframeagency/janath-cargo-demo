@@ -841,7 +841,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[role="radio"]:focus-
 .route-pick button:active,.lang-sw button:active,.menu-btn:active,.hd-cta:active,.brand:active,.nav a:active,.mnav a:active,.ft-col a:active,.qa summary:active,.lg-btns button:active{opacity:.75}
 .qa summary:hover{color:var(--blue)}
 .mnav a:hover,.o-nums a:hover{color:var(--blue)}
-.lang-sw button:hover,.menu-btn:hover{background:var(--paper)}
+.lang-sw button:not([aria-pressed="true"]):hover,.menu-btn:hover{background:var(--paper)}
 .ft-col a:active{color:var(--sky)}
 
 /* Mobile-only sticky WhatsApp / call bar */
