@@ -38,6 +38,7 @@
 <script>document.documentElement.className='js';try{var q=new URLSearchParams(location.search),r=q.get('to')||q.get('from')||localStorage.getItem('jc-route');if(r)document.documentElement.dataset.route=r==='ph'?'ph':'il'}catch(e){}</script>
 <script src="assets/js/i18n.js?v=logo1" defer></script>
 <script src="assets/js/site.js?v=logo1" defer></script>
+<script src="assets/js/ph-polish.js?v=1" defer></script>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -107,7 +108,7 @@
   <!-- HERO -->
   <section class="hero" id="top" aria-labelledby="hero-title">
     <figure class="ph ph-dark hero-media">
-      <div class="par" data-parallax="0.12"><img decoding="async" class="photo" data-desk="il" src="assets/photos/01-hero.jpg" alt="A Janath Cargo courier bringing a parcel to a family waiting at their home in Sri Lanka" width="1728" height="1296" fetchpriority="high"><img decoding="async" class="photo" data-desk="ph" src="assets/photos/03-route-philippines.jpg" alt="A mother and son packing a Janath Cargo box for family in the Philippines" width="1728" height="1296" loading="lazy"></div>
+      <div class="par" data-parallax="0.12"><img decoding="async" class="photo" data-desk="il" src="assets/photos/01-hero.jpg" alt="A Janath Cargo courier bringing a parcel to a family waiting at their home in Sri Lanka" width="1728" height="1296" fetchpriority="high"><div class="ph-frame" data-desk="ph"><img decoding="async" class="photo ph-photo" src="assets/ph-hero-1000.webp" srcset="assets/ph-hero-1000.webp 1000w, assets/ph-hero.webp 2000w" sizes="(min-width:761px) 50vw, 100vw" alt="A Janath Cargo courier handing a parcel to a mother and daughter at their gate in the Philippines" width="2000" height="1500" loading="eager"><span class="ph-mark" aria-hidden="true"><img src="assets/img/logo-mark.svg" alt="" width="186" height="138"></span></div></div>
     </figure>
     <div class="hero-shade" aria-hidden="true"></div>
     <p class="hero-tag" aria-hidden="true"><span data-desk="il" data-i18n="r.ilFull">Israel → Sri Lanka</span><span data-desk="ph" data-i18n="r.phFull">Israel → Philippines</span></p>
@@ -118,9 +119,9 @@
           <button type="button" role="radio" data-route-set="ph" aria-checked="false"><span data-i18n="r.phFull">Israel → Philippines</span></button>
         </div>
         <h1 class="display" id="hero-title" data-i18n="hero.title">Cargo from Israel,<br>delivered to their door.</h1>
-        <p class="hero-lede" data-i18n="hero.lede" data-routed>Meet Janath Cargo. Door-to-door cargo from your home in Israel to your loved ones in Sri Lanka.</p>
+        <p class="hero-lede" data-i18n="hero.lede" data-routed>Door-to-door cargo from Ramla, Israel, to Sri Lanka. We collect from your home, clear customs and deliver to their door.</p>
         <div class="hero-lines" id="call">
-          <p class="hl-sub" data-i18n="call.sub">Message us on WhatsApp or call. We reply in Sinhala or English.</p>
+          <p class="hl-sub" data-i18n="call.sub" data-routed>Message us on WhatsApp or call. We reply in Sinhala or English.</p>
           <div class="desk" data-desk="il">
           <p class="desk-h"><span data-i18n="call.deskIl">Israel team · Sri Lanka route</span></p>
           <ul class="desk-list">
@@ -186,9 +187,9 @@
         <p class="q-err" role="alert" hidden data-i18n="q.err">Enter your receipt number first.</p>
       </form>
       <ul class="q-cards">
-        <li><a class="q-card" data-wa="hello" href="https://wa.me/972547415262" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-box"/></svg><strong data-i18n="q.c1t">Send a box</strong><span data-i18n="q.c1d">Book a collection from your door in Israel.</span></a></li>
-        <li><a class="q-card" data-wa="quote" href="https://wa.me/972547415262" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><strong data-i18n="q.c2t">Get a price</strong><span data-i18n="q.c2d">Send the box size and weight. We reply with a price.</span></a></li>
-        <li><a class="q-card" href="#updates" data-signup-link><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><strong data-i18n="q.c3t">Email updates</strong><span data-i18n="q.c3d">Collection dates and route news by email.</span></a></li>
+        <li><a class="q-card" data-wa="hello" href="https://wa.me/972547415262" target="_blank" rel="noopener"><strong data-i18n="q.c1t">Send a box</strong><span data-i18n="q.c1d">Book a collection from your door in Israel.</span></a></li>
+        <li><a class="q-card" data-wa="quote" href="https://wa.me/972547415262" target="_blank" rel="noopener"><strong data-i18n="q.c2t">Get a price</strong><span data-i18n="q.c2d">Send the box size and weight. We reply with a price.</span></a></li>
+        <li><a class="q-card" href="#updates" data-signup-link><strong data-i18n="q.c3t">Email updates</strong><span data-i18n="q.c3d">Collection dates and route news by email.</span></a></li>
       </ul>
     </div>
   </section>
@@ -198,7 +199,6 @@
     <div class="wrap">
       <div class="sec-head rv">
         <div>
-          <p class="label" data-i18n="routes.label">Routes</p>
           <h2 class="h2" id="routes-title" data-i18n="routes.title">Where we deliver<span class="amb">.</span></h2>
         </div>
       </div>
@@ -208,7 +208,6 @@
           <div class="route-card-in">
             <h3 class="route-name"><span data-i18n="r.il">Israel</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span data-i18n="r.lk">Sri Lanka</span></h3>
             <p class="route-intro" data-i18n="ri.ilP">Door-to-door cargo from your home in Israel to your family's home in Sri Lanka.</p>
-            <p class="label route-inc-h" data-i18n="ri.h">What's included</p>
             <ul class="route-inc">
               <li data-i18n="ri.1">Collection from your door in Israel</li>
               <li data-i18n="ri.2">Customs clearance before delivery</li>
@@ -223,12 +222,11 @@
           <div class="route-card-in">
             <h3 class="route-name"><span data-i18n="r.il">Israel</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span data-i18n="r.ph">Philippines</span></h3>
             <p class="route-intro" data-i18n="ri.phP">Door-to-door cargo from your home in Israel to your family's home in the Philippines.</p>
-            <p class="label route-inc-h" data-i18n="ri.h">What's included</p>
             <ul class="route-inc">
               <li data-i18n="ri.1">Collection from your door in Israel</li>
               <li data-i18n="ri.2">Customs clearance before delivery</li>
               <li data-i18n="ri.3">Delivery to their door</li>
-              <li data-i18n="ri.4">Updates on WhatsApp, in Sinhala or English</li>
+              <li data-i18n="ri.4p">Updates on WhatsApp</li>
             </ul>
             <a class="link" href="#call" data-route-go="ph"><span data-i18n="routes.ctaPh">Ask about this route</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
@@ -285,8 +283,7 @@
         <p class="lede rv" data-i18n="p.lede">Send our team your receipt number on WhatsApp. We'll check the latest information for you.</p>
       </div>
       <div class="parcel-card rv">
-        <span class="parcel-icon" aria-hidden="true"><svg class="i"><use href="#i-box"/></svg></span>
-        <p data-i18n="p.card">Have your receipt number ready when you message. Our Israel team can help in Sinhala or English.</p>
+        <p data-i18n="p.card" data-routed>Have your receipt number ready when you message. Our Israel team can help in Sinhala or English.</p>
         <a class="btn btn-amber" data-wa="update" href="https://wa.me/972547415262" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="p.cta">Ask for an update</span></a>
       </div>
     </div>
@@ -315,7 +312,6 @@
     <div class="wrap">
       <div class="sec-head rv">
         <div>
-          <p class="label" data-i18n="rv.label">Reviews</p>
           <h2 class="h2" id="rv-title" data-i18n="rv.title">In our customers’ words.</h2>
         </div>
       </div>
@@ -341,7 +337,6 @@
         </div>
       </div>
       <aside class="nosend rv" id="items" aria-labelledby="ns-title">
-        <span class="nosend-i"><svg class="i" aria-hidden="true"><use href="#i-ban"/></svg></span>
         <h3 id="ns-title" data-i18n="ns.title">Ask before you pack</h3>
         <p data-i18n="ns.add">Before packing, send us a list of what is inside your box so we can check whether it can travel.</p>
         <a class="link" data-wa="item" href="https://wa.me/972547415262" target="_blank" rel="noopener"><span data-i18n="ns.ask">Not sure about an item? Ask us</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -354,7 +349,6 @@
     <div class="wrap">
       <div class="sec-head rv">
         <div>
-          <p class="label" data-i18n="o.label">Offices</p>
           <h2 class="h2" id="o-title" data-i18n="o.title">Contact us in Israel.</h2>
         </div>
       </div>
@@ -380,7 +374,6 @@
   <section class="section updates" id="updates" aria-labelledby="up-title">
     <div class="wrap up-grid">
       <div class="up-copy rv">
-        <p class="label" data-i18n="up.label">Updates</p>
         <h2 class="h2" id="up-title" data-i18n="up.title">Hear from us first<span class="amb">.</span></h2>
         <p class="lede" data-i18n="up.lede">Collection dates, delivery times and route news, by email. Leave whenever you like.</p>
         <ul class="up-list">
@@ -486,6 +479,16 @@
     <p><span data-i18n="f.credit">Website by</span> <a href="https://coreframe.agency" target="_blank" rel="noopener">COREFRAME</a></p>
   </div>
 </footer>
+<nav class="mbar" aria-label="Contact us" data-mbar>
+  <div class="mbar-in" data-desk="il">
+    <a class="btn btn-amber" data-wa="hello" data-wa-num="972547415262" href="https://wa.me/972547415262" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span></a>
+    <a class="btn btn-line" href="tel:+972547415262"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="call.call">Call</span></a>
+  </div>
+  <div class="mbar-in" data-desk="ph">
+    <a class="btn btn-amber" data-wa="hello" data-wa-num="972545825163" href="https://wa.me/972545825163" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span></a>
+    <a class="btn btn-line" href="tel:+972545825163"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="call.call">Call</span></a>
+  </div>
+</nav>
 <div class="lang-gate" data-lang-gate hidden>
   <div class="lg-card" role="dialog" aria-modal="true" aria-labelledby="lg-t">
     <img decoding="async" src="assets/img/logo-mark.svg" width="75" height="56" alt="">

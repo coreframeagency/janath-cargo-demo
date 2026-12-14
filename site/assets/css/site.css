@@ -791,3 +791,66 @@ h3.route-name{margin:0}
 .ft-logo span{font:600 22px/1 var(--body);letter-spacing:.02em}
 .lg-card img{height:56px;width:auto}
 @media (max-width:760px){.brand img{height:32px}}
+
+
+/* ===== feature/philippines-hero-polish: appended rules only; no existing rule, keyframe or script was edited ===== */
+
+/* Philippines hero photo, with the real logo laid over the box label. The crop is chosen from the panel's shape so no face
+   is ever cut: wide panels show everyone, narrower ones drop the courier, the narrowest keep the mother and the box.
+   Overlay positions are fractions of the 4:3 photo, so it follows the image at every size and with the pointer shift. */
+.hero-media .ph-frame{position:absolute;inset:0;z-index:2;container-type:size;--iw:max(100cqw,calc(100cqh * 4 / 3));--ih:calc(var(--iw) * .75);--offx:min(0px,calc(100cqw - var(--iw) * .975));--offy:max(calc(var(--ih) * -.28),calc(100cqh - var(--ih)))}
+@container (aspect-ratio < .8){.ph-photo,.ph-mark{--offx:calc(100cqw - var(--iw) * .835)}}
+@container (aspect-ratio < .6){.ph-photo,.ph-mark{--offx:calc(var(--iw) * -.388)}}
+@container (aspect-ratio < .4){.ph-photo,.ph-mark{--offx:calc(var(--iw) * -.55)}}
+html[data-route="ph"] .hero-media .photo.ph-photo{object-position:calc(var(--offx) + var(--hero-x,0px)) var(--offy)}
+.ph-mark{position:absolute;z-index:3;display:grid;place-items:center;background:#C9CBD9;transform-origin:0 0;transform:skewY(7deg);
+  left:calc(var(--offx) + var(--hero-x,0px) + var(--iw) * .6189);top:calc(var(--offy) + var(--ih) * .7176);
+  width:calc(var(--iw) * .0851);height:calc(var(--ih) * .0903);transition:left .45s ease-out}
+.ph-mark img{width:72%;height:auto}
+@supports not (width:1cqw){.ph-mark{display:none}}
+@media (min-width:761px){.ph-mark{transition-duration:.8s;transition-timing-function:cubic-bezier(.2,.7,.2,1)}}
+@media (prefers-reduced-motion:reduce){.ph-mark{transition:none}}
+
+/* Philippines route is English only: no language switch */
+html[data-route="ph"] .lang-sw,html[data-route="ph"] [data-lang-toggle]{display:none!important}
+
+/* Quick actions: plain text cards, uneven widths */
+.q-cards{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,.75fr)}
+.q-card{padding:24px}
+@media (max-width:640px){.q-cards{grid-template-columns:1fr}.q-card{padding:16px}}
+
+/* Focus rings: visible on light and dark surfaces */
+a:focus-visible,button:focus-visible,summary:focus-visible,[role="radio"]:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.hero :is(a,button):focus-visible,.journey :is(a,button):focus-visible,.contact :is(a,button):focus-visible,.ft :is(a,button):focus-visible,.parcel-card :is(a,button):focus-visible,.nosend :is(a,button):focus-visible,.moment :is(a,button):focus-visible{outline-color:var(--sky)}
+
+/* Tap targets: 44px minimum */
+.btn,.hd-cta,.lang-sw button,.menu-btn,.route-pick button,.link,.nav a,.mnav a,.ft-col a,.desk-num,.o-nums a,.qa summary,.q-card,.brand,.lg-btns button,.ft-bottom a,.c-num{min-height:44px}
+.lang-sw button,.menu-btn{min-width:44px}
+.link,.desk-num,.ft-col a,.o-nums a,.ft-bottom a,.nav a,.mnav a{display:inline-flex;align-items:center}
+.mnav a{display:flex}
+
+/* Hover and pressed states (colour only; no transitions added) */
+.btn-amber:active{background:#CE9338}
+.btn-navy:active{background:#0B1A2E}
+.btn-line:active{background:var(--paper);border-color:var(--navy)}
+.hero-lines .btn-line:active{background:rgba(231,244,250,.14);border-color:var(--white)}
+.btn-ghost-light:active{background:rgba(255,255,255,.16)}
+.link:active{opacity:.7}
+.q-card:active{background:var(--sky-bg,#E7F4FA);border-color:var(--navy)}
+.desk-num:active,.c-num:active strong,.o-nums a:active{opacity:.7}
+.route-pick button:active,.lang-sw button:active,.menu-btn:active,.hd-cta:active,.brand:active,.nav a:active,.mnav a:active,.ft-col a:active,.qa summary:active,.lg-btns button:active{opacity:.75}
+.qa summary:hover{color:var(--blue)}
+.mnav a:hover,.o-nums a:hover{color:var(--blue)}
+.lang-sw button:hover,.menu-btn:hover{background:var(--paper)}
+.ft-col a:active{color:var(--sky)}
+
+/* Mobile-only sticky WhatsApp / call bar */
+.mbar{display:none}
+@media (max-width:760px){
+  .mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--white);border-top:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
+  .mbar-in{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .mbar .btn{min-height:48px;justify-content:center}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  html.gate-open .mbar{display:none}
+}
+.lang-ft,.lang.lang-ft{min-height:44px}

@@ -31,6 +31,7 @@ window.JC_SI={
 "ri.2": "භාරදීමට පෙර රේගු නිෂ්කාශනය",
 "ri.3": "ඔවුන්ගේ නිවසටම භාරදීම",
 "ri.4": "WhatsApp හරහා තොරතුරු, සිංහලෙන් හෝ ඉංග්‍රීසියෙන්",
+"ri.4p": "WhatsApp හරහා තොරතුරු",
 "nav.talk": "අපට කතා කරන්න",
 "menu.w": "මෙනුව",
 "lang.group": "භාෂාව",
@@ -39,8 +40,8 @@ window.JC_SI={
 "nav.contact": "සම්බන්ධ වන්න",
 "cta.quote": "අමතන්න හෝ WhatsApp",
 "hero.title": "ඊශ්‍රායලයේ සිට භාණ්ඩ,<br>ඔවුන්ගේ නිවසටම.",
-"hero.lede": "Janath Cargo සමඟ ඊශ්‍රායලයේ ඔබේ නිවසේ සිට ශ්‍රී ලංකාවේ ඔබේ ආදරණීයයන්ගේ නිවස දක්වා භාණ්ඩ යවන්න.",
-"hero.lede@ph": "Janath Cargo සමඟ ඊශ්‍රායලයේ ඔබේ නිවසේ සිට පිලිපීනයේ ඔබේ ආදරණීයයන්ගේ නිවස දක්වා භාණ්ඩ යවන්න.",
+"hero.lede": "ඊශ්‍රායලයේ රම්ලා සිට ශ්‍රී ලංකාවට නිවසින් නිවසටම භාණ්ඩ යවමු. අපි ඔබේ නිවසින් භාණ්ඩ රැගෙන, රේගු නිෂ්කාශනය කර, ඔවුන්ගේ දොරකඩටම භාර දෙන්නෙමු.",
+"hero.lede@ph": "ඊශ්‍රායලයේ රම්ලා සිට පිලිපීනයට නිවසින් නිවසටම භාණ්ඩ යවමු. අපි ඔබේ නිවසින් භාණ්ඩ රැගෙන, රේගු නිෂ්කාශනය කර, ඔවුන්ගේ දොරකඩටම භාර දෙන්නෙමු.",
 "hero.cta": "පෙට්ටියක් යැවීම ගැන අසන්න",
 "w.tabs": "මිල හෝ ට්‍රැකිං",
 "w.tabQuote": "මිල දැනගන්න",
@@ -182,7 +183,9 @@ window.JC_SI={
 "f.credit": "වෙබ් අඩවිය නිර්මාණය කළේ"
 };
 window.JC_EN_PH={
-"hero.lede": "Meet Janath Cargo. Door-to-door cargo from your home in Israel to your loved ones in the Philippines.",
+"hero.lede": "Door-to-door cargo from Ramla, Israel, to the Philippines. We collect from your home, clear customs and deliver to their door.",
+"call.sub": "Message us on WhatsApp or call.",
+"p.card": "Have your receipt number ready when you message our Israel team.",
 "w.toPh": "Town in the Philippines",
 "j.s2p": "Your cargo travels from Israel to the Philippines.",
 "j.s4t": "Delivery in the Philippines",
