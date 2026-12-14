@@ -854,3 +854,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[role="radio"]:focus-
   html.gate-open .mbar{display:none}
 }
 .lang-ft,.lang.lang-ft{min-height:44px}
+
+/* Doorstep zoom section also runs on the Philippines route */
+html[data-route="ph"] .moment{display:block}
+@media (max-width:760px){html[data-route="ph"] .m-frame .photo[data-desk="ph"]{object-position:74% 50%}}
+@media (max-width:760px){.moment .m-copy{padding-bottom:calc(clamp(40px,8vh,96px) + 72px)}}

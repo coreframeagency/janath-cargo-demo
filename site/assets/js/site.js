@@ -367,7 +367,7 @@
   const setVar = (k, v) => { if (mVals[k] !== v) { mVals[k] = v; moment.style.setProperty(k, v); } };
   function setMomentMode() {
     if (!moment) return;
-    momentLive = !reduce.matches && route !== 'ph';
+    momentLive = !reduce.matches;
     moment.classList.toggle('live', momentLive);
     if (!momentLive) ['--mi-x', '--mi-y', '--mi-r', '--ms', '--mt-o', '--mt-y'].forEach((v) => { moment.style.removeProperty(v); delete mVals[v]; });
   }
