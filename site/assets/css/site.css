@@ -854,3 +854,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[role="radio"]:focus-
   html.gate-open .mbar{display:none}
 }
 .lang-ft,.lang.lang-ft{min-height:44px}
+
+/* Track + quick actions: one balanced block, both columns the same height */
+.quick-in{align-items:stretch;gap:32px;padding-block:48px}
+.q-track{display:flex;flex-direction:column;justify-content:center;padding:32px;background:var(--paper);border:1px solid var(--line)}
+.q-alt{margin:16px 0 0;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q-alt .link{font-weight:600;white-space:nowrap}
+.q-cards{grid-template-columns:1fr;grid-auto-rows:1fr;gap:0;border-top:1px solid var(--line)}
+.q-cards li{display:flex;border-bottom:1px solid var(--line)}
+.q-cards .q-card{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 24px;grid-template-rows:auto auto;column-gap:16px;row-gap:4px;align-content:center;align-items:center;padding:16px 8px;border:0;min-height:88px}
+.q-cards .q-card strong{grid-column:1;font-size:18px}
+.q-cards .q-card span{grid-column:1;max-width:46ch}
+.q-cards .q-card::after{content:"\2192";grid-column:2;grid-row:1 / span 2;font-size:20px;color:var(--blue)}
+.q-cards .q-card:hover{background:var(--paper)}
+@media (max-width:1023px){.q-track{padding:24px}}
+@media (max-width:640px){.q-track{padding:16px}.q-cards .q-card{padding:16px 0;min-height:80px}}
