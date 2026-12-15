@@ -184,6 +184,7 @@ window.JC_SI={
 "f.credit": "වෙබ් අඩවිය නිර්මාණය කළේ"
 };
 window.JC_EN_PH={
+"m.line": "Collected from your home in Israel. Delivered to their door in the Philippines<span class=\"amb\">.</span>",
 "hero.lede": "Door-to-door cargo from Ramla, Israel, to the Philippines. We collect from your home, clear customs and deliver to their door.",
 "call.sub": "Message us on WhatsApp or call.",
 "p.card": "Have your receipt number ready when you message our Israel team.",

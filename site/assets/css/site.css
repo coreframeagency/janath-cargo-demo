@@ -869,3 +869,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[role="radio"]:focus-
 .q-cards .q-card:hover{background:var(--paper)}
 @media (max-width:1023px){.q-track{padding:24px}}
 @media (max-width:640px){.q-track{padding:16px}.q-cards .q-card{padding:16px 0;min-height:80px}}
+/* Doorstep zoom section also runs on the Philippines route */
+html[data-route="ph"] .moment{display:block}
+@media (max-width:760px){html[data-route="ph"] .m-frame .photo[data-desk="ph"]{object-position:74% 50%}}
+@media (max-width:760px){.moment .m-copy{padding-bottom:calc(clamp(40px,8vh,96px) + 72px)}}
