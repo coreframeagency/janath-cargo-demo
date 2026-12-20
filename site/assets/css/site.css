@@ -799,7 +799,7 @@ h3.route-name{margin:0}
    is ever cut: wide panels show everyone, narrower ones drop the courier, the narrowest keep the mother and the box.
    Overlay positions are fractions of the 4:3 photo, so it follows the image at every size and with the pointer shift. */
 .hero-media .ph-frame{position:absolute;inset:0;z-index:2;container-type:size;--iw:max(100cqw,calc(100cqh * 4 / 3));--ih:calc(var(--iw) * .75);--offx:min(0px,calc(100cqw - var(--iw) * .975));--offy:max(calc(var(--ih) * -.28),calc(100cqh - var(--ih)))}
-@container (aspect-ratio < .8){.ph-photo,.ph-mark{--offx:calc(100cqw - var(--iw) * .835)}}
+@container (aspect-ratio < .8){.ph-photo,.ph-mark{--offx:calc(100cqw - var(--iw) * .81)}}
 @container (aspect-ratio < .6){.ph-photo,.ph-mark{--offx:calc(var(--iw) * -.388)}}
 @container (aspect-ratio < .4){.ph-photo,.ph-mark{--offx:calc(var(--iw) * -.55)}}
 html[data-route="ph"] .hero-media .photo.ph-photo{object-position:calc(var(--offx) + var(--hero-x,0px)) var(--offy)}
