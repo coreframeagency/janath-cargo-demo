@@ -929,3 +929,6 @@ html[lang="si"] .sl-col li{line-height:1.6}
 
 /* Office row: both numbers on one line so the three columns share one height */
 @media (min-width:761px){.office .o-nums{display:flex;flex-direction:row;flex-wrap:wrap;column-gap:32px;row-gap:0}.office .o-nums a{display:inline-flex;width:auto}}
+
+/* Mobile pass: very narrow phones (<=380px) — hero phone rows wrap so buttons never clip */
+@media (max-width:380px){.hero-lines .desk-row{flex-wrap:wrap}.hero-lines .desk-act{width:100%}.hero-lines .desk-act .btn-amber{flex:1}}
