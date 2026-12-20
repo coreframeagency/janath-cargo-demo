@@ -926,3 +926,6 @@ html[lang="si"] .m-line{box-sizing:content-box;max-width:min(calc(100% - 2 * cla
 .send-list .sl-ask{margin-top:24px}
 html[lang="si"] .sl-col li{line-height:1.6}
 @media (max-width:760px){.send-list{margin-top:48px}.sl-grid{grid-template-columns:1fr}.sl-col{padding:16px 16px 24px}}
+
+/* Office row: both numbers on one line so the three columns share one height */
+@media (min-width:761px){.office .o-nums{display:flex;flex-direction:row;flex-wrap:wrap;column-gap:32px;row-gap:0}.office .o-nums a{display:inline-flex;width:auto}}
