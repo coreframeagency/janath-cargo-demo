@@ -873,3 +873,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[role="radio"]:focus-
 html[data-route="ph"] .moment{display:block}
 @media (max-width:760px){html[data-route="ph"] .m-frame .photo[data-desk="ph"]{object-position:74% 50%}}
 @media (max-width:760px){.moment .m-copy{padding-bottom:calc(clamp(40px,8vh,96px) + 72px)}}
+
+/* Track section: actions on the left, tracking panel on the right (desktop only; DOM order unchanged) */
+@media (min-width:1024px){
+  .quick-in{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+  .quick-in .q-cards{grid-column:1;grid-row:1}
+  .quick-in .q-track{grid-column:2;grid-row:1}
+}
